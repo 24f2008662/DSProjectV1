@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+.venv_*/
+ENV/
+env.bak/
+venv.bak/
+myenv/
+.myenv/
+python-env/
+.python-env/
+virtualenv/
+.virtualenv/
+
+# Environment variables
+.env
+
+# Cache directory
+cache/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
